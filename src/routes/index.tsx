@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Plus, Sparkles } from "lucide-react";
+import { Plus } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import amexIcon from "@/assets/amex-icon.png";
 import { ChatMessage, type ChatMessageData } from "@/components/chat/ChatMessage";
 import { Composer, type ChatMode } from "@/components/chat/Composer";
 
@@ -165,9 +166,13 @@ function Index() {
     <div className="flex h-[100dvh] flex-col bg-background">
       <header className="flex items-center justify-between border-b border-border px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
         <div className="flex items-center gap-2.5">
-          <span className="grid size-9 place-items-center rounded-2xl bg-primary text-primary-foreground">
-            <Sparkles className="size-4.5" />
-          </span>
+          <img
+            src={amexIcon}
+            alt="AMex logo"
+            width={36}
+            height={36}
+            className="size-9 rounded-2xl"
+          />
           <div className="leading-tight">
             <h1 className="font-heading text-base font-semibold tracking-tight">AMex</h1>
             <p className="text-[0.68rem] uppercase tracking-[0.2em] text-muted-foreground">
