@@ -79,8 +79,8 @@ export function Composer({
                 onSubmit();
               }
             }}
-            placeholder="Ask ANex anything…"
-            aria-label="Message ANex"
+            placeholder="Ask AMex anything…"
+            aria-label="Message AMex"
             className="max-h-40 flex-1 resize-none bg-transparent py-2 text-[0.95rem] text-foreground outline-none placeholder:text-muted-foreground"
           />
           {streaming ? (
@@ -104,7 +104,7 @@ export function Composer({
           )}
         </form>
         <p className="text-center text-[0.68rem] text-muted-foreground">
-          ANex can make mistakes. Verify important details.
+          AMex can make mistakes. Verify important details.
         </p>
       </div>
     </div>

@@ -69,13 +69,13 @@ export function ChatMessage({ message, pending }: { message: ChatMessageData; pe
       >
         {!isUser && (
           <span className="block text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-primary">
-            ANex
+            AMex
           </span>
         )}
         <div className="space-y-3 whitespace-pre-wrap break-words">
           {message.content ? renderContent(message.content) : null}
           {pending && !message.content && (
-            <span className="flex gap-1.5 py-1" aria-label="ANex is thinking">
+            <span className="flex gap-1.5 py-1" aria-label="AMex is thinking">
               <span className="size-2 animate-bounce rounded-full bg-primary [animation-delay:-0.2s]" />
               <span className="size-2 animate-bounce rounded-full bg-primary [animation-delay:-0.1s]" />
               <span className="size-2 animate-bounce rounded-full bg-primary" />
