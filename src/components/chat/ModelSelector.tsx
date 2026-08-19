@@ -20,7 +20,7 @@ export function ModelSelector({
 }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const active = MODELS.find((model) => model.id === value) ?? MODELS[0];
+  const active = MODELS.find((model) => model.id === value) ?? MODELS[0]!;
 
   useEffect(() => {
     if (!open) return;
