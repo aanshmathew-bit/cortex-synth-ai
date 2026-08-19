@@ -12,7 +12,14 @@ const bodySchema = z.object({
     .min(1)
     .max(40),
   mode: z.enum(["quick", "deep", "creative"]).default("quick"),
+  model: z.enum(["swift", "reasoner", "lite"]).default("swift"),
 });
+
+const MODEL_IDS: Record<string, string> = {
+  swift: "google/gemini-3.7-flash",
+  reasoner: "google/gemini-3.1-pro-preview",
+  lite: "google/gemini-3.1-flash-lite",
+};
 
 const BASE_PERSONA = `You are AMex, a universal AI super-assistant.
 You combine sharp real-time wit, deep structured reasoning, creative versatility and everyday practicality.
