@@ -8,17 +8,17 @@ import { Composer, type ChatMode } from "@/components/chat/Composer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ANex — Your Universal AI Assistant" },
+      { title: "AMex — Your Universal AI Assistant" },
       {
         name: "description",
         content:
-          "ANex is a mobile-first AI super-assistant: quick answers, deep reasoning and creative writing in one installable chat app.",
+          "AMex is a mobile-first AI super-assistant: quick answers, deep reasoning and creative writing in one installable chat app.",
       },
-      { property: "og:title", content: "ANex — Your Universal AI Assistant" },
+      { property: "og:title", content: "AMex — Your Universal AI Assistant" },
       {
         property: "og:description",
         content:
-          "Chat with ANex for quick answers, structured deep analysis or creative work — installable on your phone.",
+          "Chat with AMex for quick answers, structured deep analysis or creative work — installable on your phone.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const STORAGE_KEY = "anex.chat.v1";
+const STORAGE_KEY = "amex.chat.v1";
 
 const SUGGESTIONS = [
   "Explain quantum computing like I'm 12",
@@ -99,7 +99,7 @@ function Index() {
 
         if (!response.ok || !response.body) {
           const payload = await response.json().catch(() => null);
-          throw new Error(payload?.error ?? "ANex could not answer right now.");
+          throw new Error(payload?.error ?? "AMex could not answer right now.");
         }
 
         const reader = response.body.getReader();
@@ -136,7 +136,7 @@ function Index() {
 
         if (!assembled) {
           setMessages((current) => current.filter((item) => item.id !== replyId));
-          setError("ANex returned an empty response. Try again.");
+          setError("AMex returned an empty response. Try again.");
         }
       } catch (caught) {
         if ((caught as Error).name !== "AbortError") {
@@ -169,7 +169,7 @@ function Index() {
             <Sparkles className="size-4.5" />
           </span>
           <div className="leading-tight">
-            <h1 className="font-heading text-base font-semibold tracking-tight">ANex</h1>
+            <h1 className="font-heading text-base font-semibold tracking-tight">AMex</h1>
             <p className="text-[0.68rem] uppercase tracking-[0.2em] text-muted-foreground">
               universal assistant
             </p>

@@ -77,17 +77,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ANex — Universal AI Assistant" },
+      { title: "AMex — Universal AI Assistant" },
       {
         name: "description",
         content:
-          "ANex is a mobile-first AI super-assistant for quick answers, deep reasoning and creative work.",
+          "AMex is a mobile-first AI super-assistant for quick answers, deep reasoning and creative work.",
       },
       { name: "theme-color", content: "#0b0e14" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-title", content: "ANex" },
+      { name: "apple-mobile-web-app-title", content: "AMex" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
-      { property: "og:title", content: "ANex — Universal AI Assistant" },
+      { property: "og:title", content: "AMex — Universal AI Assistant" },
       {
         property: "og:description",
         content: "Quick answers, deep analysis and creative writing in one installable chat app.",
