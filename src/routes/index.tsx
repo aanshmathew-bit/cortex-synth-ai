@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Menu, Plus } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import amexIcon from "@/assets/amex-icon.png";
+import amexLogo from "@/assets/amex-logo.png.asset.json";
 import { ChatMessage, type ChatMessageData } from "@/components/chat/ChatMessage";
 import { Composer, type ChatMode } from "@/components/chat/Composer";
 import { ModelSelector, type ModelId } from "@/components/chat/ModelSelector";
@@ -258,7 +258,7 @@ function Index() {
               <Menu className="size-4" />
             </button>
             <img
-              src={amexIcon}
+              src={amexLogo.url}
               alt="AMex logo"
               width={32}
               height={32}
