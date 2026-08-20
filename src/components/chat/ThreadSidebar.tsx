@@ -1,7 +1,7 @@
 import { MessageSquare, Pencil, Plus, Trash2, X } from "lucide-react";
 import { useState } from "react";
 
-import amexIcon from "@/assets/amex-icon.png";
+import amexLogo from "@/assets/amex-logo.png.asset.json";
 import { cn } from "@/lib/utils";
 
 export interface ThreadSummary {
@@ -58,7 +58,7 @@ export function ThreadSidebar({
       >
         <div className="flex items-center justify-between gap-2 border-b border-sidebar-border px-4 pb-3 pt-[max(0.85rem,env(safe-area-inset-top))]">
           <div className="flex items-center gap-2.5">
-            <img src={amexIcon} alt="AMex logo" width={32} height={32} className="size-8 rounded-xl" />
+            <img src={amexLogo.url} alt="AMex logo" width={32} height={32} className="size-8 rounded-xl" />
             <span className="font-heading text-sm font-semibold tracking-tight">AMex</span>
           </div>
           <button
