@@ -1,5 +1,5 @@
 import { MessageSquare, Pencil, Plus, Trash2, X } from "lucide-react";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 
 import amexLogo from "@/assets/amex-logo.png.asset.json";
 import { cn } from "@/lib/utils";
@@ -19,6 +19,7 @@ interface ThreadSidebarProps {
   onDelete: (id: string) => void;
   open: boolean;
   onClose: () => void;
+  footer?: ReactNode;
 }
 
 export function ThreadSidebar({
@@ -30,6 +31,7 @@ export function ThreadSidebar({
   onDelete,
   open,
   onClose,
+  footer,
 }: ThreadSidebarProps) {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [draft, setDraft] = useState("");
@@ -142,6 +144,8 @@ export function ThreadSidebar({
             </div>
           ))}
         </nav>
+
+        {footer}
       </aside>
     </>
   );
